@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T18:24:26Z",
+ "generatedAt": "2026-12-12T17:02:18Z",
  "windowDays": 30,
  "items": [
   {
@@ -9,8 +9,8 @@
    "source": "mavlink/qgroundcontrol releases",
    "sourceId": "rel-qgc",
    "sourceClass": "release",
-   "publishedAt": "2026-12-11T18:21:37Z",
-   "summary": "Development build of master at 84d215d1ea (committed 2026-12-11T17:49:22Z), published 2026-12-11 18:21 UTC by Publish Builds . This release is replaced whenever every platform has built the packages of a newer master commit, so its files change without notice and are not tested like a stable…",
+   "publishedAt": "2026-12-12T16:41:20Z",
+   "summary": "Development build of master at f2904a79a6 (committed 2026-12-12T16:11:08Z), published 2026-12-12 16:41 UTC by Publish Builds . This release is replaced whenever every platform has built the packages of a newer master commit, so its files change without notice and are not tested like a stable…",
    "matchedQuery": null,
    "alsoMatched": []
   },
@@ -5360,114 +5360,6 @@
    "publishedAt": "2026-11-12T23:01:09Z",
    "summary": "What's Changed third_party: single source of truth for the MAVLink hash by @bansiesta in #3186 docs: update Offboard guide to match available setpoints by @timothyanderson096-ocdealcheck in #3187 docs: fix two broken API reference links by @mmporong in #3185 apple: include dSYM in artifacts by…",
    "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.08577",
-   "title": "Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation",
-   "url": "https://arxiv.org/abs/2611.08577",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-12T16:51:56Z",
-   "summary": "We present Meituan-Robotics-0 (MR0), a vision-language-action foundation model and embodied-agent system for stationary-base desktop manipulation. MR0 combines 147 million vision-language samples with 15,060 hours of curated robot trajectories spanning 12 embodiments. A three-stage training recipe…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "url:448f7773d13d8505",
-   "title": "Artificial Muscles Give Robots Precise Control",
-   "url": "https://www.grasp.upenn.edu/news/artificial-muscles-give-robots-precise-control",
-   "source": "UPenn GRASP news",
-   "sourceId": "lab-grasp",
-   "sourceClass": "lab",
-   "publishedAt": "2026-11-12T15:10:10Z",
-   "summary": "Original Article A robotic finger presses a piano key, pauses and moves to the next note. An artificial eye shifts […]",
-   "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.16822",
-   "title": "A Class of Bayesian Conjugate Distributions on $SE_n(3)$ for Motion Estimation",
-   "url": "https://arxiv.org/abs/2611.16822",
-   "source": "arXiv cs.RO listing",
-   "sourceId": "arxiv-cs.RO",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-12T13:58:05Z",
-   "summary": "This paper proposes a novel class of Bayesian Conjugate Distributions (BCDs) on extended special Euclidean groups SE_n(3) for global motion uncertainty representation and estimation. BCDs are constructed by restricting matrix Gaussian distributions on ambient Euclidean space to SE_n(3), avoiding…",
-   "matchedQuery": "cs.RO listing",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.16589",
-   "title": "STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2611.16589",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-12T10:21:49Z",
-   "summary": "Robotic manipulation often requires both spatial scene understanding and task history. However, many vision-language-action (VLA) policies rely primarily on current observations, without explicitly integrating spatial structure and task history. Appearance-based memories can be sensitive to…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.11854",
-   "title": "Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation",
-   "url": "https://arxiv.org/abs/2611.11854",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-12T07:42:29Z",
-   "summary": "Vision-language-action (VLA) models pair a vision-language backbone with an action head, but in closed-loop control the backbone sits on the control-critical path: while it computes, the robot keeps moving, so each executed action is conditioned on an increasingly stale observation. A larger…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.16374",
-   "title": "ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder",
-   "url": "https://arxiv.org/abs/2611.16374",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-12T06:42:31Z",
-   "summary": "Recent advances in robotic manipulation have enabled increasingly complex and dexterous behaviors, yet existing benchmarks still focus on simple pick-and-place tasks and lack a systematic framework for measuring progress in robot learning along the axis of task difficulty. We present ManiLadder, a…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.16218",
-   "title": "A Coupled Control Barrier Function Approach to Deadlock-Free Multi-Robot Conflict Resolution",
-   "url": "https://arxiv.org/abs/2611.16218",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-12T03:09:36Z",
-   "summary": "Many robotic applications involve scenarios where multiple robots interact and the decisions of one robot influence the behavior of others. This paper presents a quadratic programming (QP)-based feedback controller for multi-robot conflict resolution with input constraints. Safety is enforced using…",
-   "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.16116",
-   "title": "Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories",
-   "url": "https://arxiv.org/abs/2611.16116",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-11T23:51:27Z",
-   "summary": "Coding agents are evaluated mostly on general-purpose software, but domain-specific systems require domain-aware evaluation. Robot software is a particularly challenging case: Robot Operating System 2 (ROS 2) packages have their own build tools, simulators and learning frameworks are built on…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.15937",
-   "title": "MOSAIC: Modular Obstacle and Spatial-Aware Framework for Manipulation In Cluttered Scenes",
-   "url": "https://arxiv.org/abs/2611.15937",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-11T19:32:35Z",
-   "summary": "Vision-Language-Action (VLA) models have demonstrated strong performance in robotic manipulation, yet most rely primarily on 2D visual observations and language instructions, leaving scene geometry and obstacle relationships to be inferred implicitly. This limitation is particularly problematic in…",
-   "matchedQuery": "Robot-learning evaluation",
    "alsoMatched": []
   }
  ]
