@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:02:18Z",
+ "generatedAt": "2026-12-13T16:14:34Z",
  "windowDays": 30,
  "items": [
   {
@@ -9,8 +9,20 @@
    "source": "mavlink/qgroundcontrol releases",
    "sourceId": "rel-qgc",
    "sourceClass": "release",
-   "publishedAt": "2026-12-12T16:41:20Z",
-   "summary": "Development build of master at f2904a79a6 (committed 2026-12-12T16:11:08Z), published 2026-12-12 16:41 UTC by Publish Builds . This release is replaced whenever every platform has built the packages of a newer master commit, so its files change without notice and are not tested like a stable…",
+   "publishedAt": "2026-12-13T14:13:41Z",
+   "summary": "Development build of master at 7f595234b8 (committed 2026-12-13T13:43:34Z), published 2026-12-13 14:13 UTC by Publish Builds . This release is replaced whenever every platform has built the packages of a newer master commit, so its files change without notice and are not tested like a stable…",
+   "matchedQuery": null,
+   "alsoMatched": []
+  },
+  {
+   "id": "url:daf0c04d4d8b525e",
+   "title": "1.5.4",
+   "url": "https://github.com/ros-navigation/navigation2/releases/tag/1.5.4",
+   "source": "ros-navigation/navigation2 releases",
+   "sourceId": "rel-nav2",
+   "sourceClass": "release",
+   "publishedAt": "2026-12-12T23:55:10Z",
+   "summary": "Relase Lyrical 1.5.4 ( #6966 )",
    "matchedQuery": null,
    "alsoMatched": []
   },
@@ -5336,30 +5348,6 @@
    "publishedAt": "2026-11-13T16:17:00Z",
    "summary": "Vision-language-action (VLA) models adapt web-pretrained vision-language models to output robot actions, so that web knowledge carries over to physical control. In under 4 years the field has moved from RT-2, the first VLA, to open models that fine-tune on a single consumer GPU and to proprietary…",
    "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.17859",
-   "title": "Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design",
-   "url": "https://arxiv.org/abs/2611.17859",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-13T07:48:08Z",
-   "summary": "Safe navigation of robot collectives requires coordinating motion and deformation so that the collective can traverse constrained environments while ensuring each robot's safety. Existing controllers for swarmalator collectives largely rely on local control, where each robot receives an individual…",
-   "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "url:b21348a0cbfbb833",
-   "title": "v4.2.0",
-   "url": "https://github.com/mavlink/MAVSDK/releases/tag/v4.2.0",
-   "source": "mavlink/MAVSDK releases",
-   "sourceId": "rel-mavsdk",
-   "sourceClass": "release",
-   "publishedAt": "2026-11-12T23:01:09Z",
-   "summary": "What's Changed third_party: single source of truth for the MAVLink hash by @bansiesta in #3186 docs: update Offboard guide to match available setpoints by @timothyanderson096-ocdealcheck in #3187 docs: fix two broken API reference links by @mmporong in #3185 apple: include dSYM in artifacts by…",
-   "matchedQuery": null,
    "alsoMatched": []
   }
  ]
