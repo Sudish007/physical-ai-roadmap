@@ -1,7 +1,153 @@
 {
- "generatedAt": "2026-12-17T08:37:33Z",
+ "generatedAt": "2026-12-18T08:29:41Z",
  "windowDays": 30,
  "items": [
+  {
+   "id": "url:67c4949a8191a747",
+   "title": "QGroundControl Daily Build",
+   "url": "https://github.com/mavlink/qgroundcontrol/releases/tag/daily",
+   "source": "mavlink/qgroundcontrol releases",
+   "sourceId": "rel-qgc",
+   "sourceClass": "release",
+   "publishedAt": "2026-12-18T02:13:43Z",
+   "summary": "Development build of master at 320af94ddf (committed 2026-12-18T01:43:25Z), published 2026-12-18 02:13 UTC by Publish Builds . This release is replaced whenever every platform has built the packages of a newer master commit, so its files change without notice and are not tested like a stable…",
+   "matchedQuery": null,
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.29351",
+   "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+   "url": "https://arxiv.org/abs/2612.29351",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T18:38:59Z",
+   "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence…",
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.29337",
+   "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+   "url": "https://arxiv.org/abs/2612.29337",
+   "source": "arXiv cs.RO listing",
+   "sourceId": "arxiv-cs.RO",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T18:32:06Z",
+   "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers.…",
+   "matchedQuery": "cs.RO listing",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.28978",
+   "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+   "url": "https://arxiv.org/abs/2612.28978",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T15:51:15Z",
+   "summary": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and…",
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
+  },
+  {
+   "id": "url:b60cb06be3836ff4",
+   "title": "RISE-UP Holds its Inaugural Workshop on Responsible Innovation at the University of Pennsylvania",
+   "url": "https://www.grasp.upenn.edu/news/rise-up-holds-its-inaugural-workshop-on-responsible-innovation-at-the-university-of-pennsylvania",
+   "source": "UPenn GRASP news",
+   "sourceId": "lab-grasp",
+   "sourceClass": "lab",
+   "publishedAt": "2026-12-17T15:27:07Z",
+   "summary": "Written by Jillian Mallon Caption for featured image: RISE-UP Director Mark Yim proposes his four questions for responsible innovation at […]",
+   "matchedQuery": null,
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.28879",
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "url": "https://arxiv.org/abs/2612.28879",
+   "source": "arXiv cs.RO listing",
+   "sourceId": "arxiv-cs.RO",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T15:07:48Z",
+   "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control…",
+   "matchedQuery": "cs.RO listing",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.28667",
+   "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+   "url": "https://arxiv.org/abs/2612.28667",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T13:33:01Z",
+   "summary": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are difficult to integrate. To address these challenges, we intro- duce SOFT-VLA, a compact multimodal policy that predicts…",
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.28459",
+   "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+   "url": "https://arxiv.org/abs/2612.28459",
+   "source": "arXiv cs.RO listing",
+   "sourceId": "arxiv-cs.RO",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T11:57:42Z",
+   "summary": "Vision-language-action (VLA) policies are vulnerable to adversarial patches, pixel perturbations, malicious instructions, and backdoor triggers. Attacks arising mid-execution are particularly dangerous, as they can induce irreversible physical damage. Existing defences face a trade-off…",
+   "matchedQuery": "cs.RO listing",
+   "alsoMatched": [
+    "Robot-learning evaluation"
+   ]
+  },
+  {
+   "id": "arxiv:2612.28282",
+   "title": "EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild",
+   "url": "https://arxiv.org/abs/2612.28282",
+   "source": "arXiv cs.RO listing",
+   "sourceId": "arxiv-cs.RO",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T09:50:01Z",
+   "summary": "Fusing head and wrist views for 3-D hand reconstruction and object pose estimation requires spatially and temporally aligned camera trajectories. However, the devices use separate coordinate frames and clocks, and their pose estimates drift independently. To address these challenges, we present…",
+   "matchedQuery": "cs.RO listing",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.24999",
+   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+   "url": "https://arxiv.org/abs/2612.24999",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T08:32:07Z",
+   "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent…",
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.17736",
+   "title": "How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study",
+   "url": "https://arxiv.org/abs/2612.17736",
+   "source": "arXiv query: Safe autonomy",
+   "sourceId": "arxiv-q-safe-autonomy",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T07:09:53Z",
+   "summary": "Reinforcement learning (RL) provides a flexible framework for robot navigation by learning long-horizon behaviors that balance multiple task objectives. However, goal reaching and collision avoidance are naturally conflicting objectives, and it remains unclear where and how safety constraints…",
+   "matchedQuery": "Safe autonomy",
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.27871",
+   "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+   "url": "https://arxiv.org/abs/2612.27871",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-17T04:11:31Z",
+   "summary": "Flow-matching vision-language-action (VLA) policies generate actions through a solver trajectory, repeatedly evaluating a conditional velocity field at its intermediate states. This raises a fundamental question for policy distillation: should a student imitate a sampled teacher action, or the…",
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
+  },
   {
    "id": "url:eef51dea551599fc",
    "title": "release-lyrical-20261217",
@@ -15,18 +161,6 @@
    "alsoMatched": []
   },
   {
-   "id": "url:67c4949a8191a747",
-   "title": "QGroundControl Daily Build",
-   "url": "https://github.com/mavlink/qgroundcontrol/releases/tag/daily",
-   "source": "mavlink/qgroundcontrol releases",
-   "sourceId": "rel-qgc",
-   "sourceClass": "release",
-   "publishedAt": "2026-12-16T20:27:52Z",
-   "summary": "Development build of master at 22c37bac67 (committed 2026-12-16T19:20:13Z), published 2026-12-16 20:27 UTC by Publish Builds . This release is replaced whenever every platform has built the packages of a newer master commit, so its files change without notice and are not tested like a stable…",
-   "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
    "id": "url:4b7a9ff5f5cf4fe8",
    "title": "4.2.0",
    "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
@@ -36,6 +170,46 @@
    "publishedAt": "2026-12-16T19:45:53Z",
    "summary": "Version 4.2.0 (December 16, 2026) Significant new features d42b35249 Spatial tendons now support capstan friction , friction at a bend that grows with the tension, so that a tendon over a site or around a geom can hold a load heavier than the pull on its other end. Set capstan on interior sites or…",
    "matchedQuery": null,
+   "alsoMatched": []
+  },
+  {
+   "id": "arxiv:2612.27445",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "url": "https://arxiv.org/abs/2612.27445",
+   "source": "arXiv cs.RO listing",
+   "sourceId": "arxiv-cs.RO",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-16T19:29:29Z",
+   "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet…",
+   "matchedQuery": "cs.RO listing",
+   "alsoMatched": [
+    "Robot-learning evaluation"
+   ]
+  },
+  {
+   "id": "arxiv:2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "source": "arXiv cs.RO listing",
+   "sourceId": "arxiv-cs.RO",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-16T19:04:53Z",
+   "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with…",
+   "matchedQuery": "cs.RO listing",
+   "alsoMatched": [
+    "Robot-learning evaluation"
+   ]
+  },
+  {
+   "id": "arxiv:2612.27334",
+   "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.27334",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
+   "sourceClass": "arxiv",
+   "publishedAt": "2026-12-16T18:49:20Z",
+   "summary": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation…",
+   "matchedQuery": "Robot-learning evaluation",
    "alsoMatched": []
   },
   {
@@ -102,15 +276,13 @@
    "id": "arxiv:2612.26114",
    "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
    "url": "https://arxiv.org/abs/2612.26114",
-   "source": "arXiv cs.RO listing",
-   "sourceId": "arxiv-cs.RO",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
    "sourceClass": "arxiv",
    "publishedAt": "2026-12-16T08:09:37Z",
    "summary": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to…",
-   "matchedQuery": "cs.RO listing",
-   "alsoMatched": [
-    "Robot-learning evaluation"
-   ]
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
   },
   {
    "id": "arxiv:2612.25945",
@@ -152,28 +324,25 @@
    "id": "arxiv:2612.25745",
    "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
    "url": "https://arxiv.org/abs/2612.25745",
-   "source": "arXiv cs.RO listing",
-   "sourceId": "arxiv-cs.RO",
+   "source": "arXiv query: Robot-learning evaluation",
+   "sourceId": "arxiv-q-robot-learning-eval",
    "sourceClass": "arxiv",
    "publishedAt": "2026-12-16T02:02:16Z",
    "summary": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas…",
-   "matchedQuery": "cs.RO listing",
-   "alsoMatched": [
-    "Robot-learning evaluation"
-   ]
+   "matchedQuery": "Robot-learning evaluation",
+   "alsoMatched": []
   },
   {
    "id": "arxiv:2612.25700",
    "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
    "url": "https://arxiv.org/abs/2612.25700",
-   "source": "arXiv cs.RO listing",
-   "sourceId": "arxiv-cs.RO",
+   "source": "arXiv eess.SY listing",
+   "sourceId": "arxiv-eess.SY",
    "sourceClass": "arxiv",
    "publishedAt": "2026-12-16T00:53:32Z",
    "summary": "Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free reinforcement…",
-   "matchedQuery": "cs.RO listing",
+   "matchedQuery": "eess.SY listing",
    "alsoMatched": [
-    "eess.SY listing",
     "Robot-learning evaluation"
    ]
   },
@@ -199,18 +368,6 @@
    "publishedAt": "2026-12-15T18:56:53Z",
    "summary": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear…",
    "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2612.24999",
-   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-   "url": "https://arxiv.org/abs/2612.24999",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-12-15T18:01:01Z",
-   "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent…",
-   "matchedQuery": "Robot-learning evaluation",
    "alsoMatched": []
   },
   {
@@ -943,18 +1100,6 @@
    "publishedAt": "2026-12-10T22:46:38Z",
    "summary": "Coordinated manipulation among independently controlled robots requires shared task understanding and compatible action execution, under partial observations and evolving workspace dynamics. However, independently executed VLA policies lack a shared reasoning basis for consistent team coordination…",
    "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2612.17736",
-   "title": "How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study",
-   "url": "https://arxiv.org/abs/2612.17736",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-12-10T22:18:33Z",
-   "summary": "Reinforcement learning (RL) provides a flexible framework for robot navigation by learning long-horizon behaviors that balance multiple task objectives. However, goal reaching and collision avoidance are naturally conflicting objectives, and it remains unclear where and how safety constraints…",
-   "matchedQuery": "Safe autonomy",
    "alsoMatched": []
   },
   {
@@ -5507,246 +5652,6 @@
    "publishedAt": "2026-11-18T09:11:18Z",
    "summary": "Safe reinforcement learning (RL) aims to prevent agents from taking actions that are dangerous or destructive to their environment. This is especially important for safety-critical domains, such as robotics or autonomous driving. Formal verification can be used to prove agent safety through safety…",
    "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23963",
-   "title": "CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training",
-   "url": "https://arxiv.org/abs/2611.23963",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T06:57:52Z",
-   "summary": "In precision manipulation, small errors in alignment or force can cause jamming or deformation, making contact feedback essential for adapting pretrained vision-language-action (VLA) models to these tasks. A single tactile observation leaves the response to recent actions ambiguous. Direct tactile…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23961",
-   "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
-   "url": "https://arxiv.org/abs/2611.23961",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T06:51:53Z",
-   "summary": "In contact-rich dexterous manipulation, occlusion by the fingers and interacting objects obscures local geometry, preventing visual observations from fully capturing contact locations. Visually similar scenes may also differ subtly in the relative positions of interacting objects, leading to…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23926",
-   "title": "GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation",
-   "url": "https://arxiv.org/abs/2611.23926",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T06:17:14Z",
-   "summary": "Vision-language-action (VLA) models generate local actions from visual observations, language, and robot state, but long-horizon manipulation requires the global task intent to remain grounded in the currently executable context. We propose GTI (Grounding Task Intent), which uses the current…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23867",
-   "title": "Control-Aware Separating Hyperplanes for Control Barrier Functions in Planar Navigation",
-   "url": "https://arxiv.org/abs/2611.23867",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T05:19:45Z",
-   "summary": "Separating hyperplanes are widely used in Control Barrier Function (CBF)-based collision avoidance, yet their orientations strongly govern control intervention-the deviation of the applied control from the robot's nominal command. Existing methods typically select hyperplane orientations from…",
-   "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23843",
-   "title": "RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2611.23843",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T04:49:41Z",
-   "summary": "Vision-Language-Action (VLA) models have emerged as a promising paradigm for general-purpose robotic manipulation, yet their performance often degrades on long-horizon tasks that require multiple interdependent manipulations. Instead of burdening the VLA policies with long-horizon reasoning…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "url:0395280583db0cf1",
-   "title": "gz-sim10_10.7.0: Prepare for 10.7.0 release (#4239)",
-   "url": "https://github.com/gazebosim/gz-sim/releases/tag/gz-sim10_10.7.0",
-   "source": "gazebosim/gz-sim releases",
-   "sourceId": "rel-gz-sim",
-   "sourceClass": "release",
-   "publishedAt": "2026-11-18T03:50:22Z",
-   "summary": "",
-   "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23676",
-   "title": "Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need",
-   "url": "https://arxiv.org/abs/2611.23676",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T01:04:46Z",
-   "summary": "Vision-Language-Action models have demonstrated strong manipulation capabilities. A limitation of VLA models is that most manipulation datasets focus on parallel-jaw gripper systems, making transfer to multi-finger hands challenging, particularly as teleoperation datasets are harder to collect with…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23654",
-   "title": "Radar-Native Control Barrier Functions: Doppler Range Rate as a Measured Barrier Derivative",
-   "url": "https://arxiv.org/abs/2611.23654",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-18T00:19:52Z",
-   "summary": "Safe control around dynamic obstacles requires information about both distance and relative motion. Range-based filters commonly reconstruct the required range rate from successive range measurements or from obstacle-state estimators, which can introduce estimator delay or sensitivity to range…",
-   "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "url:3a937ca9d8b4dcdc",
-   "title": "v4.2.1",
-   "url": "https://github.com/mavlink/MAVSDK/releases/tag/v4.2.1",
-   "source": "mavlink/MAVSDK releases",
-   "sourceId": "rel-mavsdk",
-   "sourceClass": "release",
-   "publishedAt": "2026-11-17T23:38:38Z",
-   "summary": "What's Changed info: fix binary-to-hex string truncation and trailing null by @ARYA-mgc in #3220 action: don't arm after failed switch to Hold by @julianoes in #3221 Full Changelog : v4.2.0...v4.2.1",
-   "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.23589",
-   "title": "Recoverability, Not Invariance: Certified Safety for Robots at the Limits of Performance",
-   "url": "https://arxiv.org/abs/2611.23589",
-   "source": "arXiv eess.SY listing",
-   "sourceId": "arxiv-eess.SY",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T22:40:23Z",
-   "summary": "Safety certification in robotics typically rests on forward invariance of the deployed controller, a property that demands high-fidelity models at the edge of the operating envelope, exactly where models are least reliable and robots perform best. As a result, many of the behaviors we most want…",
-   "matchedQuery": "eess.SY listing",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.20011",
-   "title": "ReactBench-AD: Do Driving VLAs and World-Action Models React to Imminent Hazards in Their Path?",
-   "url": "https://arxiv.org/abs/2611.20011",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T19:28:26Z",
-   "summary": "Vision-Language-Action models (VLAs) and World-Action Models (WAMs) have emerged in autonomous driving with the promise of strong generalization to long-tail scenarios. Although these models achieve state-of-the-art results on autonomous driving benchmarks, most existing benchmarks are dominated by…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "url:3d9efe80708ac78a",
-   "title": "v1.18.0-rc2",
-   "url": "https://github.com/PX4/PX4-Autopilot/releases/tag/v1.18.0-rc2",
-   "source": "PX4/PX4-Autopilot releases",
-   "sourceId": "rel-px4",
-   "sourceClass": "release",
-   "publishedAt": "2026-11-17T18:54:58Z",
-   "summary": "What's Changed This is a pre-release for flight testing, full release notes can be found here . Behaviour changes since rc1: Battery failsafe: the distance-aware return (\"bingo fuel\") is part of COM_LOW_BAT_ACT again. Option 3 now returns when the remaining flight time is only just enough to get…",
-   "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22954",
-   "title": "Sim2CBF: From Forward Simulations to Implicit Control Barrier Function Safety Filtering without Model Derivatives",
-   "url": "https://arxiv.org/abs/2611.22954",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T15:42:13Z",
-   "summary": "Failure avoidance in complex robot-environment interactions is challenging because the underlying dynamics are difficult to model accurately, and available predictive models may not provide reliable derivatives. We present Sim2CBF, a failure-avoidance framework that solves the Control Barrier…",
-   "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22927",
-   "title": "Sideslip-Conditioned Drift Trajectory Planning with Flow Matching and Control Barrier Functions",
-   "url": "https://arxiv.org/abs/2611.22927",
-   "source": "arXiv query: Safe autonomy",
-   "sourceId": "arxiv-q-safe-autonomy",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T15:25:48Z",
-   "summary": "Drifting, the deliberate control of a vehicle at large sideslip angles, is relevant to both motorsport and recovery from unexpected oversteer. Existing autonomous drifting methods typically determine drift intensity through predefined reference trajectories, optimization objectives, or learned…",
-   "matchedQuery": "Safe autonomy",
-   "alsoMatched": []
-  },
-  {
-   "id": "url:edc39f8933163ba5",
-   "title": "Innovation & Impact Podcast: Garrett Reisman’s Journey from Penn to Space",
-   "url": "https://www.grasp.upenn.edu/news/innovation-impact-podcast-garrett-reismans-journey-from-penn-to-space",
-   "source": "UPenn GRASP news",
-   "sourceId": "lab-grasp",
-   "sourceClass": "lab",
-   "publishedAt": "2026-11-17T15:05:40Z",
-   "summary": "This episode of Penn Engineering’s Innovation & Impact podcast features Penn alum Garrett Reisman, a NASA astronaut, former SpaceX executive […]",
-   "matchedQuery": null,
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22878",
-   "title": "Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies",
-   "url": "https://arxiv.org/abs/2611.22878",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T14:52:57Z",
-   "summary": "Reinforcement learning (RL) enables post-training of flow-based vision-language-action (VLA) policies by optimizing expected task return through environment interaction. However, this optimization raises two challenges: policy updates can alter the velocity-field geometry underlying the score…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22666",
-   "title": "VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2611.22666",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T12:22:38Z",
-   "summary": "Our aim is to accelerate autoregressive vision-language-action models (VLAs), which generate robot actions one token at a time. Speculative decoding makes this possible: a lightweight draft model proposes several tokens at once, and the VLA verifies them in a single pass, accepting only those that…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22584",
-   "title": "InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation",
-   "url": "https://arxiv.org/abs/2611.22584",
-   "source": "arXiv cs.RO listing",
-   "sourceId": "arxiv-cs.RO",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T11:07:45Z",
-   "summary": "Existing agentic manipulation systems treat pretrained vision-language-action (VLA) policies as opaque, language-only primitives: when a policy call fails under unfamiliar instructions or scene perturbations, the agent cannot steer its behavior and is forced into futile retries or costly manual…",
-   "matchedQuery": "cs.RO listing",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22453",
-   "title": "VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2611.22453",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T09:18:38Z",
-   "summary": "Vision-Language-Action (VLA) models integrate visual perception, language understanding, and action generation to control robots. Testing these systems produces trajectories and task outcomes, but existing approaches provide limited guidance on using these recorded trajectories to assess subsequent…",
-   "matchedQuery": "Robot-learning evaluation",
-   "alsoMatched": []
-  },
-  {
-   "id": "arxiv:2611.22395",
-   "title": "CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation",
-   "url": "https://arxiv.org/abs/2611.22395",
-   "source": "arXiv query: Robot-learning evaluation",
-   "sourceId": "arxiv-q-robot-learning-eval",
-   "sourceClass": "arxiv",
-   "publishedAt": "2026-11-17T08:43:29Z",
-   "summary": "Vision-Language-Action (VLA) models achieve high success rates on the LIBERO benchmark but remain sensitive to paraphrasing. Existing VLAs ranging from 0.6B to 7.5B parameters experience a 22-52 point performance drop on LIBERO-Para while SmolVLA exhibits an even larger decline, from 83\\% to 8\\%.…",
-   "matchedQuery": "Robot-learning evaluation",
    "alsoMatched": []
   }
  ]
